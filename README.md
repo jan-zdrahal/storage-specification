@@ -83,13 +83,7 @@ The repository content must not contradict the DOI-bound publication.
 
 ---
 
-## 6. Related Specifications
-
-N/A
-
----
-
-## 7. License
+## 6. License
 
 This specification is licensed under:
 
